@@ -1,0 +1,9 @@
+Expected JSON structure:
+   [
+     {
+       "text": "Paper accepted at ...",
+       "year": "2025",
+       "icon": "🏆"          // optional, defaults to 🏅
+     },
+
+   ]
