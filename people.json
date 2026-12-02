@@ -1,8 +1,8 @@
 [
-     {
-       "name": "Dr. Jane Doe",
-       "role": "Lab Director · Computer Science",
-       "bio": "Research in ...",
-       "image": "jane-doe.jpg"   // filename inside images/ folder
-     },
-   ]
+    {
+        "name": "Dr. Jane Doe",
+        "role": "Lab Director · Computer Science",
+        "bio": "Research in artificial intelligence, visual analytics, and machine learning.",
+        "image": "jane-doe.jpg"
+    }
+]
