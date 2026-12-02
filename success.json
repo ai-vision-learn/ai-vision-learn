@@ -1,9 +1,13 @@
-Expected JSON structure:
    [
      {
-       "text": "Paper accepted at ...",
-       "year": "2025",
-       "icon": "🏆"          // optional, defaults to 🏅
+       "text": "Investigating the Relationship Between Geomagnetic Activity and Network System Performance (Ege Gunaydin, SURF award 2026)",
+       "year": "2026",
+       "icon": "🏆"          
      },
+      {
+       "text": "Evaluating Mask Persistence and Instructor-Matching Thresholds for Student Face Anonymization in Recorded Class Videos (Khoi Vu, SURF award 2026)",
+       "year": "2026",
+       "icon": "🏆"          
+     }
 
    ]
