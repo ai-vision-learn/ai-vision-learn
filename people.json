@@ -1,0 +1,8 @@
+[
+     {
+       "name": "Dr. Jane Doe",
+       "role": "Lab Director · Computer Science",
+       "bio": "Research in ...",
+       "image": "jane-doe.jpg"   // filename inside images/ folder
+     },
+   ]
