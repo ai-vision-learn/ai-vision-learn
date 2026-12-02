@@ -10,5 +10,11 @@
         "role": "Student · Computer Science",
         "bio": "Machine learning, Graph",
         "image": "ege.jpg"
+    },
+    {
+        "name": "Khoi Vu",
+        "role": "Student · Computer Science",
+        "bio": "Computer Vision",
+        "image": "khoi.jpg"
     }
 ]
