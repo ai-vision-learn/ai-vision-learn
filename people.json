@@ -4,5 +4,11 @@
         "role": "Lab Director · Computer Science",
         "bio": "Research in artificial intelligence, visual analytics, and machine learning.",
         "image": "amir.jpg"
+    },
+    {
+        "name": "Ege Gunaydin",
+        "role": "Student · Computer Science",
+        "bio": "Machine learning, Graph",
+        "image": "ege.jpg"
     }
 ]
