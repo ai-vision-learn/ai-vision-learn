@@ -261,6 +261,7 @@ a {
     font-weight: 700;
     transition: .25s ease;
     cursor: pointer;
+    border: none;
 }
 
 .btn-primary {
@@ -537,18 +538,30 @@ section {
 
 .person-card {
     padding: 28px;
+    text-align: center;
 }
 
-.avatar {
-    width: 68px;
-    height: 68px;
-    border-radius: 18px;
+.avatar-img {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 18px;
+    border: 2px solid rgba(98,182,255,.35);
+    background: #1a2b40;
+}
+
+.avatar-fallback {
+    width: 82px;
+    height: 82px;
+    border-radius: 50%;
     display: grid;
     place-items: center;
-    font-size: 20px;
+    font-size: 24px;
     font-weight: 800;
     background: linear-gradient(135deg, #243d61, #20284b);
-    margin-bottom: 20px;
+    margin: 0 auto 18px;
+    border: 2px solid rgba(98,182,255,.2);
 }
 
 .person-card h3 {
@@ -565,6 +578,57 @@ section {
 .person-card p {
     color: var(--muted);
     font-size: 14px;
+}
+
+/* =========================
+   Recent Success
+   ========================= */
+
+.success-grid {
+    margin-top: 48px;
+    display: grid;
+    gap: 14px;
+}
+
+.success-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 20px 25px;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: rgba(255,255,255,.03);
+    transition: .25s;
+}
+
+.success-item:hover {
+    background: rgba(255,255,255,.06);
+    border-color: rgba(98,182,255,.2);
+}
+
+.success-icon {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 18px;
+    background: linear-gradient(135deg, rgba(71,230,177,.15), rgba(98,182,255,.12));
+    border: 1px solid rgba(71,230,177,.15);
+}
+
+.success-text {
+    font-size: 15px;
+    color: #d7e2f2;
+}
+
+.success-year {
+    margin-left: auto;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 13px;
+    flex-shrink: 0;
 }
 
 /* =========================
@@ -653,6 +717,115 @@ section {
 .contact-link:hover {
     border-color: rgba(98,182,255,.35);
     color: var(--accent);
+}
+
+/* =========================
+   Join Lab Verification
+   ========================= */
+
+.verify-box {
+    margin-top: 18px;
+    padding: 20px;
+    border-radius: 13px;
+    border: 1px dashed rgba(98,182,255,.3);
+    background: rgba(98,182,255,.04);
+}
+
+.verify-question {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #d7e2f2;
+}
+
+.verify-input-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.verify-input {
+    flex: 1;
+    min-width: 140px;
+    padding: 11px 14px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+    background: rgba(0,0,0,.3);
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+    transition: border-color .2s;
+}
+
+.verify-input:focus {
+    border-color: rgba(98,182,255,.5);
+}
+
+.verify-btn {
+    padding: 11px 20px;
+    border-radius: 9px;
+    border: none;
+    background: linear-gradient(135deg, var(--accent), #8bd0ff);
+    color: #06111e;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.verify-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 22px rgba(98,182,255,.25);
+}
+
+.verify-message {
+    margin-top: 12px;
+    font-size: 13px;
+    min-height: 18px;
+}
+
+.verify-message.error {
+    color: #ff7b7b;
+}
+
+.verify-message.success {
+    color: var(--accent-3);
+}
+
+.email-reveal {
+    margin-top: 18px;
+    padding: 18px 22px;
+    border-radius: 12px;
+    background: rgba(71,230,177,.08);
+    border: 1px solid rgba(71,230,177,.25);
+    display: none;
+}
+
+.email-reveal.visible {
+    display: block;
+}
+
+.email-reveal .email-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--accent-3);
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.email-reveal .email-address {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: .5px;
+    color: #eef5ff;
+    word-break: break-all;
+}
+
+.email-reveal .email-address .at,
+.email-reveal .email-address .dot {
+    color: var(--accent-3);
+    font-weight: 600;
 }
 
 /* =========================
@@ -777,6 +950,15 @@ footer {
         flex-direction: column;
         align-items: flex-start;
     }
+
+    .success-item {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .success-year {
+        margin-left: 0;
+    }
 }
 </style>
 </head>
@@ -806,6 +988,7 @@ footer {
             <a href="#about">About</a>
             <a href="#research">Research</a>
             <a href="#people">People</a>
+            <a href="#success">Success</a>
             <a href="#publications">Publications</a>
             <a href="#contact" class="nav-cta">Join the Lab</a>
         </nav>
@@ -1131,7 +1314,7 @@ footer {
 
 
 <!-- =========================
-     PEOPLE
+     PEOPLE — dynamic from JSON
      ========================= -->
 
 <section id="people">
@@ -1150,64 +1333,38 @@ footer {
             meaningful questions with AI.
         </p>
 
-        <div class="people-grid">
+        <div class="people-grid" id="peopleGrid">
+            <!-- Populated by JavaScript from people.json -->
+            <p style="color: var(--muted);">Loading people…</p>
+        </div>
 
-            <article class="person-card reveal">
+    </div>
 
-                <div class="avatar">MA</div>
-
-                <h3>Dr. Md. Amiruzzaman</h3>
-
-                <div class="person-role">
-                    Lab Director · Computer Science
-                </div>
-
-                <p>
-                    Research in artificial intelligence, visual analytics,
-                    machine learning, computer vision, data mining,
-                    cybersecurity, and educational intelligence.
-                </p>
-
-            </article>
+</section>
 
 
-            <article class="person-card reveal">
+<!-- =========================
+     RECENT SUCCESS
+     ========================= -->
 
-                <div class="avatar">ST</div>
+<section id="success">
 
-                <h3>Student Researchers</h3>
+    <div class="container">
 
-                <div class="person-role">
-                    Undergraduate & Graduate Researchers
-                </div>
+        <div class="section-label">Recent Success</div>
 
-                <p>
-                    Students develop research projects spanning
-                    AI-VISION, AI-LEARN, machine learning, computer
-                    vision, and intelligent systems.
-                </p>
+        <h2 class="section-title">
+            Milestones &amp; achievements.
+        </h2>
 
-            </article>
+        <p class="section-intro">
+            Highlights from our research, student accomplishments,
+            and collaborative projects.
+        </p>
 
-
-            <article class="person-card reveal">
-
-                <div class="avatar">+</div>
-
-                <h3>Collaborators</h3>
-
-                <div class="person-role">
-                    Interdisciplinary Research Partners
-                </div>
-
-                <p>
-                    We welcome collaborations across computer science,
-                    education, social science, accessibility, and
-                    other disciplines.
-                </p>
-
-            </article>
-
+        <div class="success-grid" id="successGrid">
+            <!-- Populated by JavaScript from success.json -->
+            <p style="color: var(--muted);">Loading recent success…</p>
         </div>
 
     </div>
@@ -1301,7 +1458,7 @@ footer {
 
 
 <!-- =========================
-     CONTACT
+     CONTACT / JOIN
      ========================= -->
 
 <section id="contact">
@@ -1332,12 +1489,36 @@ footer {
                     Let's connect.
                 </p>
 
-                <div class="contact-links">
-                    <a class="contact-link"
-                       href="mailto:amiruzzaman@wcupa.edu">
-                        Email the Lab
-                    </a>
+                <!-- HUMAN VERIFICATION + EMAIL REVEAL -->
+                <div class="verify-box">
+                    <div class="verify-question" id="verifyQuestion">
+                        Are you human? What is 7 + 5?
+                    </div>
 
+                    <div class="verify-input-row">
+                        <input
+                            type="text"
+                            class="verify-input"
+                            id="verifyInput"
+                            placeholder="Enter the answer"
+                            autocomplete="off"
+                        >
+                        <button class="verify-btn" id="verifyBtn">
+                            Verify &amp; Reveal Email
+                        </button>
+                    </div>
+
+                    <div class="verify-message" id="verifyMessage"></div>
+
+                    <div class="email-reveal" id="emailReveal">
+                        <div class="email-label">Lab Contact Email</div>
+                        <div class="email-address">
+                            mamiruzzaman<span class="at"> AT </span>wcupa<span class="dot"> DOT </span>edu
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-links" style="margin-top: 20px;">
                     <a class="contact-link"
                        href="https://www.wcupa.edu/"
                        target="_blank">
@@ -1364,8 +1545,9 @@ footer {
                     Educational Intelligence
                 </p>
 
-                <a href="mailto:amiruzzaman@wcupa.edu"
-                   class="btn btn-primary">
+                <a href="#contact"
+                   class="btn btn-primary"
+                   onclick="document.getElementById('verifyInput').focus(); return false;">
                     Start a Conversation →
                 </a>
 
@@ -1584,6 +1766,193 @@ window.addEventListener("mousemove", e => {
     mouse.y = e.clientY;
 });
 
+
+/* =========================================================
+   DYNAMIC PEOPLE FROM people.json
+   =========================================================
+   Expected JSON structure:
+   [
+     {
+       "name": "Dr. Jane Doe",
+       "role": "Lab Director · Computer Science",
+       "bio": "Research in ...",
+       "image": "jane-doe.jpg"   // filename inside images/ folder
+     },
+     ...
+   ]
+   ========================================================= */
+
+const peopleGrid = document.getElementById("peopleGrid");
+
+async function loadPeople() {
+    try {
+        const response = await fetch("people.json");
+        if (!response.ok) throw new Error("people.json not found");
+        const people = await response.json();
+
+        if (!Array.isArray(people) || people.length === 0) {
+            peopleGrid.innerHTML = '<p style="color: var(--muted);">No people data available.</p>';
+            return;
+        }
+
+        peopleGrid.innerHTML = people.map(person => {
+            const initials = (person.name || "?")
+                .split(" ")
+                .map(w => w[0])
+                .join("")
+                .slice(0, 2)
+                .toUpperCase();
+
+            const hasImage = person.image && person.image.trim() !== "";
+
+            return `
+                <article class="person-card reveal">
+                    ${hasImage
+                        ? `<img
+                                class="avatar-img"
+                                src="images/${person.image}"
+                                alt="${person.name}"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                           >
+                           <div class="avatar-fallback" style="display:none;">${initials}</div>`
+                        : `<div class="avatar-fallback">${initials}</div>`
+                    }
+                    <h3>${person.name || "Unnamed"}</h3>
+                    <div class="person-role">${person.role || ""}</div>
+                    <p>${person.bio || ""}</p>
+                </article>
+            `;
+        }).join("");
+
+        // Re-observe new reveal elements
+        document.querySelectorAll("#peopleGrid .reveal").forEach(el => {
+            observer.observe(el);
+        });
+
+    } catch (err) {
+        console.warn("Could not load people.json:", err);
+        peopleGrid.innerHTML = `
+            <p style="color: var(--muted);">
+                People data could not be loaded. 
+                Please ensure <code>people.json</code> exists in the same directory.
+            </p>
+        `;
+    }
+}
+
+loadPeople();
+
+
+/* =========================================================
+   DYNAMIC SUCCESS FROM success.json
+   =========================================================
+   Expected JSON structure:
+   [
+     {
+       "text": "Paper accepted at ...",
+       "year": "2025",
+       "icon": "🏆"          // optional, defaults to 🏅
+     },
+     ...
+   ]
+   ========================================================= */
+
+const successGrid = document.getElementById("successGrid");
+
+async function loadSuccess() {
+    try {
+        const response = await fetch("success.json");
+        if (!response.ok) throw new Error("success.json not found");
+        const items = await response.json();
+
+        if (!Array.isArray(items) || items.length === 0) {
+            successGrid.innerHTML = '<p style="color: var(--muted);">No recent success data available.</p>';
+            return;
+        }
+
+        successGrid.innerHTML = items.map(item => `
+            <div class="success-item reveal">
+                <div class="success-icon">${item.icon || "🏅"}</div>
+                <div class="success-text">${item.text}</div>
+                ${item.year ? `<div class="success-year">${item.year}</div>` : ""}
+            </div>
+        `).join("");
+
+        document.querySelectorAll("#successGrid .reveal").forEach(el => {
+            observer.observe(el);
+        });
+
+    } catch (err) {
+        console.warn("Could not load success.json:", err);
+        successGrid.innerHTML = `
+            <p style="color: var(--muted);">
+                Recent success data could not be loaded. 
+                Please ensure <code>success.json</code> exists in the same directory.
+            </p>
+        `;
+    }
+}
+
+loadSuccess();
+
+
+/* =========================================================
+   HUMAN VERIFICATION + EMAIL REVEAL
+   =========================================================
+   Simple human check: answer a basic arithmetic question.
+   On success, reveal email as "mamiruzzaman AT wcupa DOT edu".
+   ========================================================= */
+
+const verifyInput   = document.getElementById("verifyInput");
+const verifyBtn     = document.getElementById("verifyBtn");
+const verifyMessage = document.getElementById("verifyMessage");
+const emailReveal   = document.getElementById("emailReveal");
+const verifyQuestion = document.getElementById("verifyQuestion");
+
+// Correct answer for the verification question (7 + 5 = 12)
+const CORRECT_ANSWER = 12;
+
+function checkVerification() {
+    const raw = verifyInput.value.trim();
+
+    if (raw === "") {
+        verifyMessage.textContent = "Please enter an answer.";
+        verifyMessage.className = "verify-message error";
+        return;
+    }
+
+    const answer = Number(raw);
+
+    if (!Number.isFinite(answer)) {
+        verifyMessage.textContent = "Please enter a valid number.";
+        verifyMessage.className = "verify-message error";
+        return;
+    }
+
+    if (answer === CORRECT_ANSWER) {
+        verifyMessage.textContent = "Verification successful — email revealed below.";
+        verifyMessage.className = "verify-message success";
+        emailReveal.classList.add("visible");
+        verifyInput.disabled = true;
+        verifyBtn.disabled = true;
+        verifyBtn.textContent = "Verified ✓";
+        verifyBtn.style.opacity = "0.7";
+        verifyBtn.style.cursor = "default";
+    } else {
+        verifyMessage.textContent = "Incorrect answer. Please try again.";
+        verifyMessage.className = "verify-message error";
+        emailReveal.classList.remove("visible");
+    }
+}
+
+verifyBtn.addEventListener("click", checkVerification);
+
+verifyInput.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") {
+        e.preventDefault();
+        checkVerification();
+    }
+});
 </script>
 
 </body>
