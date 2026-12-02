@@ -16,5 +16,23 @@
         "role": "Student · Computer Science",
         "bio": "Computer Vision",
         "image": "khoi.jpg"
+    },
+    {
+        "name": "Sebastian Tran",
+        "role": "Student · Computer Science",
+        "bio": "Computer Vision, Network",
+        "image": "sebastian.jpg"
+    },
+    {
+        "name": "Huy Nguyen",
+        "role": "Student · Computer Science",
+        "bio": "Computer Vision, Network",
+        "image": "huy.jpg"
+    },
+    {
+        "name": "Richard Brown",
+        "role": "Student · Computer Science",
+        "bio": "Computer Security",
+        "image": "richie.jpg"
     }
 ]
